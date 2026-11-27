@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("hand-platter", [["path",{"d":"M6 10.5A6 6 0 0 1 18 10.5"}],["path",{"d":"M4 10.5H20"}],["circle",{"cx":"12","cy":"3.3","r":"1","fill":"currentColor","stroke":"none"}],["path",{"d":"M2.5 14.5H6L10.5 17H14.2C15.1 17 15.8 16.3 15.8 15.4S15.1 13.8 14.2 13.8H10.5"}],["path",{"d":"M15.8 15.6L19.6 13.4C20.4 13 21.3 13.3 21.6 14.1S21.4 15.7 20.7 16.1L14.5 20H9L6 18.5H2.5"}]]);

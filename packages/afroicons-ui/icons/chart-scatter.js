@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("chart-scatter", [["path",{"d":"M4 3.5V20H20.5"}],["circle",{"cx":"8.5","cy":"15.5","r":"1.3","fill":"currentColor","stroke":"none"}],["circle",{"cx":"11.5","cy":"10","r":"1.3","fill":"currentColor","stroke":"none"}],["circle",{"cx":"15","cy":"13","r":"1.3","fill":"currentColor","stroke":"none"}],["circle",{"cx":"18.5","cy":"7.5","r":"1.3","fill":"currentColor","stroke":"none"}],["circle",{"cx":"10.5","cy":"6","r":"1.3","fill":"currentColor","stroke":"none"}]]);

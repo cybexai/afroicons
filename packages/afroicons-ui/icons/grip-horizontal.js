@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("grip-horizontal", [["circle",{"cx":"5.5","cy":"9","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"9","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"18.5","cy":"9","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"5.5","cy":"15","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"15","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"18.5","cy":"15","r":"1.5","fill":"currentColor","stroke":"none"}]]);

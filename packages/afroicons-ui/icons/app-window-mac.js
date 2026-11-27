@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("app-window-mac", [["rect",{"x":"2.5","y":"4","width":"19","height":"16","rx":"2.5"}],["circle",{"cx":"6","cy":"7.5","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"9","cy":"7.5","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"7.5","r":"1","fill":"currentColor","stroke":"none"}],["path",{"d":"M6 11.5H18"}]]);

@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("baggage-claim", [["path",{"d":"M2.5 4H3.5C4.6 4 5.5 4.9 5.5 6V16H21"}],["rect",{"x":"8","y":"6.5","width":"5.5","height":"9.5","rx":"1.5"}],["rect",{"x":"15.5","y":"10","width":"5","height":"6","rx":"1.5"}],["path",{"d":"M9.8 6.5V5H11.7V6.5"}],["circle",{"cx":"8","cy":"19","r":"1.5"}],["circle",{"cx":"18.5","cy":"19","r":"1.5"}]]);

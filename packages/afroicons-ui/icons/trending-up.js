@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("trending-up", [["path",{"d":"M3 17L9 11L13 15L21 7"}],["path",{"d":"M15.5 7H21V12.5"}]]);

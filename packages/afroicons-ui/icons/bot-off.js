@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("bot-off", [["path",{"d":"M12 8.5H16.5A3 3 0 0 1 19.5 11.5V15.8"}],["path",{"d":"M16.8 20.5H7.5A3 3 0 0 1 4.5 17.5V11.5A3 3 0 0 1 5.4 9.4"}],["path",{"d":"M12 8.5V5.5"}],["circle",{"cx":"12","cy":"4.3","r":"1.2"}],["path",{"d":"M2.5 12.5V15.5M21.5 12.5V15.5"}],["circle",{"cx":"8.6","cy":"13.6","r":"1.1","fill":"currentColor","stroke":"none"}],["path",{"d":"M3.5 3.5L20.5 20.5"}]]);

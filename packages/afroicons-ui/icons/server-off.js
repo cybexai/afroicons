@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("server-off", [["path",{"d":"M7.2 3.5H19A2 2 0 0 1 21 5.5V8.5A2 2 0 0 1 19 10.5H14.2"}],["path",{"d":"M6.8 10.5H5A2 2 0 0 1 3 8.5V6.7"}],["path",{"d":"M5 13.5H9.8"}],["path",{"d":"M17.2 13.5H19A2 2 0 0 1 21 15.5V17.3"}],["path",{"d":"M16.8 20.5H5A2 2 0 0 1 3 18.5V15.5A2 2 0 0 1 5 13.5"}],["path",{"d":"M11 7H17"}],["path",{"d":"M10.5 17H13.3"}],["circle",{"cx":"7","cy":"17","r":"0.95","fill":"currentColor","stroke":"none"}],["path",{"d":"M3.5 3.5L20.5 20.5"}]]);

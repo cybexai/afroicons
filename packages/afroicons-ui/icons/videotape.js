@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("videotape", [["rect",{"x":"2.5","y":"4.5","width":"19","height":"15","rx":"2.2"}],["path",{"d":"M2.5 8.5H21.5"}],["rect",{"x":"6","y":"11.5","width":"12","height":"5","rx":"2.5"}],["circle",{"cx":"9","cy":"14","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"15","cy":"14","r":"1","fill":"currentColor","stroke":"none"}]]);

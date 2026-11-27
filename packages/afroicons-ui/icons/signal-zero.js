@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("signal-zero", [["circle",{"cx":"4","cy":"20","r":"0.95","fill":"currentColor","stroke":"none"}],["circle",{"cx":"8","cy":"20","r":"0.95","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"20","r":"0.95","fill":"currentColor","stroke":"none"}],["circle",{"cx":"16","cy":"20","r":"0.95","fill":"currentColor","stroke":"none"}],["circle",{"cx":"20","cy":"20","r":"0.95","fill":"currentColor","stroke":"none"}]]);

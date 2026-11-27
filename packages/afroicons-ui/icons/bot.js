@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("bot", [["rect",{"x":"4.5","y":"8.5","width":"15","height":"12","rx":"3"}],["path",{"d":"M12 8.5V5.5"}],["circle",{"cx":"12","cy":"4.3","r":"1.2"}],["path",{"d":"M2.5 12.5V15.5M21.5 12.5V15.5"}],["circle",{"cx":"9","cy":"13.2","r":"1.1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"15","cy":"13.2","r":"1.1","fill":"currentColor","stroke":"none"}],["path",{"d":"M10 17H14"}]]);

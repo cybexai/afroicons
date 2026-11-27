@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("satellite", [["path",{"d":"M8.9 12L12 8.9L15.1 12L12 15.1Z"}],["path",{"d":"M3.7 7.6L7.6 3.7L10.9 6.9L6.9 10.9Z"}],["path",{"d":"M13.1 17.1L17.1 13.1L20.3 16.4L16.4 20.3Z"}],["path",{"d":"M8.9 8.9L10.4 10.4M13.6 13.6L15.1 15.1M10.4 13.6L8.9 15.1"}],["circle",{"cx":"8","cy":"16","r":"1.2","fill":"currentColor","stroke":"none"}]]);

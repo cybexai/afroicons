@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("server-crash", [["path",{"d":"M5 3.5H19A2 2 0 0 1 21 5.5V8.5A2 2 0 0 1 19 10.5H5A2 2 0 0 1 3 8.5V5.5A2 2 0 0 1 5 3.5Z"}],["circle",{"cx":"7","cy":"7","r":"0.95","fill":"currentColor","stroke":"none"}],["path",{"d":"M11 7H17"}],["path",{"d":"M11.5 20.5H5A2 2 0 0 1 3 18.5V15.5A2 2 0 0 1 5 13.5H12"}],["circle",{"cx":"7","cy":"17","r":"0.95","fill":"currentColor","stroke":"none"}],["path",{"d":"M18.5 13.5H19A2 2 0 0 1 21 15.5V18.5A2 2 0 0 1 19 20.5H18"}],["path",{"d":"M17 9L14 14.5H18L15 21"}]]);

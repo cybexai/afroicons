@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("keyboard-music", [["rect",{"x":"2.5","y":"5","width":"19","height":"14","rx":"2.5"}],["rect",{"x":"6","y":"5","width":"2.5","height":"6.5","rx":"0.6"}],["rect",{"x":"10.75","y":"5","width":"2.5","height":"6.5","rx":"0.6"}],["rect",{"x":"15.5","y":"5","width":"2.5","height":"6.5","rx":"0.6"}],["path",{"d":"M7.25 11.5V19M12 11.5V19M16.75 11.5V19"}]]);

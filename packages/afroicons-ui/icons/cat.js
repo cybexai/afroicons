@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("cat", [["path",{"d":"M5 9.5V4L9 7.2C10 6.9 11 6.8 12 6.8S14 6.9 15 7.2L19 4V9.5C20 10.8 20.5 12.4 20.5 14C20.5 18 16.7 20.5 12 20.5S3.5 18 3.5 14C3.5 12.4 4 10.8 5 9.5Z"}],["circle",{"cx":"9","cy":"13","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"15","cy":"13","r":"1","fill":"currentColor","stroke":"none"}],["path",{"d":"M10.8 16.2L12 17L13.2 16.2"}]]);

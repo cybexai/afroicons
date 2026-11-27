@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("train-front", [["rect",{"x":"5","y":"3","width":"14","height":"14.5","rx":"3.5"}],["path",{"d":"M8.5 6.5H15.5C16 6.5 16.5 7 16.5 7.5V10C16.5 10.5 16 11 15.5 11H8.5C8 11 7.5 10.5 7.5 10V7.5C7.5 7 8 6.5 8.5 6.5Z"}],["circle",{"cx":"8.8","cy":"14.3","r":"0.95","fill":"currentColor","stroke":"none"}],["circle",{"cx":"15.2","cy":"14.3","r":"0.95","fill":"currentColor","stroke":"none"}],["path",{"d":"M8.5 17.5L6.5 21M15.5 17.5L17.5 21"}]]);

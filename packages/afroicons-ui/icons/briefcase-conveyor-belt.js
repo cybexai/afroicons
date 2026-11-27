@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("briefcase-conveyor-belt", [["rect",{"x":"5","y":"6.5","width":"14","height":"8.5","rx":"2"}],["path",{"d":"M9.5 6.5V5C9.5 4.2 10.2 3.5 11 3.5H13C13.8 3.5 14.5 4.2 14.5 5V6.5"}],["path",{"d":"M3 18H21"}],["circle",{"cx":"6","cy":"20.6","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"20.6","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"18","cy":"20.6","r":"1","fill":"currentColor","stroke":"none"}]]);

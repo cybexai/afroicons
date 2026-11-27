@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("battery", [["rect",{"x":"2.5","y":"7","width":"16","height":"10","rx":"2.5"}],["path",{"d":"M21 10.5V13.5"}]]);

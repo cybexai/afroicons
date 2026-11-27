@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("departure-board", [["path",{"d":"M10.5 6.5H4.5C3.4 6.5 2.5 7.4 2.5 8.5V18.5H15.5V16"}],["path",{"d":"M2.5 13.5H10.5"}],["path",{"d":"M4 18.5V20.5H6.5V18.5M11.5 18.5V20.5H14V18.5"}],["circle",{"cx":"5.5","cy":"16","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12.5","cy":"16","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"16.5","cy":"7.5","r":"5"}],["path",{"d":"M16.5 5V7.5L18.2 8.6"}]]);

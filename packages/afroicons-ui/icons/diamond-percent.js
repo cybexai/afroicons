@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("diamond-percent", [["path",{"d":"M10.9 3.9C11.5 3.3 12.5 3.3 13.1 3.9L20.1 10.9C20.7 11.5 20.7 12.5 20.1 13.1L13.1 20.1C12.5 20.7 11.5 20.7 10.9 20.1L3.9 13.1C3.3 12.5 3.3 11.5 3.9 10.9Z"}],["path",{"d":"M14.6 9.4L9.4 14.6"}],["circle",{"cx":"9.7","cy":"9.7","r":"1.1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"14.3","cy":"14.3","r":"1.1","fill":"currentColor","stroke":"none"}]]);

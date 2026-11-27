@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("radiation", [["path",{"d":"M9 12L3.2 12A8.8 8.8 0 0 1 7.6 4.4L10.5 9.4A3 3 0 0 0 9 12Z"}],["path",{"d":"M13.5 9.4L16.4 4.4A8.8 8.8 0 0 1 20.8 12L15 12A3 3 0 0 0 13.5 9.4Z"}],["path",{"d":"M13.5 14.6L16.4 19.6A8.8 8.8 0 0 1 7.6 19.6L10.5 14.6A3 3 0 0 0 13.5 14.6Z"}],["circle",{"cx":"12","cy":"12","r":"1.3","fill":"currentColor","stroke":"none"}]]);

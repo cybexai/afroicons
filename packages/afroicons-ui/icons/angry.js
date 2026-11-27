@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("angry", [["circle",{"cx":"12","cy":"12","r":"9"}],["path",{"d":"M7.5 7.8L10.2 9.2M16.5 7.8L13.8 9.2"}],["circle",{"cx":"9.2","cy":"11.2","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"14.8","cy":"11.2","r":"1","fill":"currentColor","stroke":"none"}],["path",{"d":"M8.5 16.6C9.4 15.4 10.6 14.8 12 14.8S14.6 15.4 15.5 16.6"}]]);

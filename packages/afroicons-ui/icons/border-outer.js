@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("border-outer", [["rect",{"x":"4","y":"4","width":"16","height":"16","rx":"1.5"}],["circle",{"cx":"8","cy":"12","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"8","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"12","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"16","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"16","cy":"12","r":"0.9","fill":"currentColor","stroke":"none"}]]);

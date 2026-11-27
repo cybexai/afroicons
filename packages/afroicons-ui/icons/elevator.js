@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("elevator", [["rect",{"x":"3.5","y":"3.5","width":"17","height":"17","rx":"2.5"}],["circle",{"cx":"9","cy":"8","r":"1.6"}],["path",{"d":"M6.5 17V13C6.5 11.9 7.4 11 8.5 11H9.5C10.6 11 11.5 11.9 11.5 13V17"}],["path",{"d":"M14.5 10.6H18.5Q19.1 10.6 18.7 10.1L16.9 7.7Q16.5 7.2 16.1 7.7L14.3 10.1Q13.9 10.6 14.5 10.6Z","fill":"currentColor","stroke":"none"}],["path",{"d":"M14.5 13.4H18.5Q19.1 13.4 18.7 13.9L16.9 16.3Q16.5 16.8 16.1 16.3L14.3 13.9Q13.9 13.4 14.5 13.4Z","fill":"currentColor","stroke":"none"}]]);

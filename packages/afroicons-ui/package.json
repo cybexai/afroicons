@@ -11,7 +11,7 @@
     "./icons.json": "./icons.json",
     "./svg/*": "./svg/*"
   },
-  "files": ["index.js", "index.d.ts", "icons.json", "svg", "LICENSE", "README.md"],
+  "files": ["index.js", "make.js", "icons", "index.d.ts", "icons.json", "svg", "LICENSE", "README.md"],
   "sideEffects": false,
   "peerDependencies": { "react": ">=17", "lucide-react": ">=0.400.0" },
   "keywords": ["react", "icons", "svg", "africa", "afroicons", "lucide", "ui"],

@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("message-square-quote", [["path",{"d":"M20.5 15C20.5 16.1 19.6 17 18.5 17H8L3.5 20.5V5.5C3.5 4.4 4.4 3.5 5.5 3.5H18.5C19.6 3.5 20.5 4.4 20.5 5.5Z"}],["circle",{"cx":"9.6","cy":"11.4","r":"1.5","fill":"currentColor","stroke":"none"}],["path",{"d":"M8.1 11.3C8.1 9.3 8.9 7.9 10.6 7"}],["circle",{"cx":"14.9","cy":"11.4","r":"1.5","fill":"currentColor","stroke":"none"}],["path",{"d":"M13.4 11.3C13.4 9.3 14.2 7.9 15.9 7"}]]);

@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("router", [["path",{"d":"M5 13H19A2 2 0 0 1 21 15V18.5A2 2 0 0 1 19 20.5H5A2 2 0 0 1 3 18.5V15A2 2 0 0 1 5 13Z"}],["circle",{"cx":"7","cy":"16.8","r":"0.95","fill":"currentColor","stroke":"none"}],["circle",{"cx":"10","cy":"16.8","r":"0.95","fill":"currentColor","stroke":"none"}],["path",{"d":"M14 16.75H17"}],["path",{"d":"M12 13V9.5"}],["path",{"d":"M9.5 7A3.5 3.5 0 0 1 14.5 7"}],["path",{"d":"M7.4 4.6A6.5 6.5 0 0 1 16.6 4.6"}]]);

@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("earth-lock", [["path",{"d":"M10.9 20.9A9 9 0 1 1 20.9 10.7"}],["path",{"d":"M7.6 6.9L9.4 6.2L11 6.1L14 6.5L15.4 10L16.7 9.8L15.4 12.1L14.6 14.3L12.1 16.9L10.8 14.1L10.5 11.6L7.9 11.1L5.6 9.2Z","fill":"currentColor","stroke":"none"}],["rect",{"x":"14","y":"15","width":"7","height":"6","rx":"1.5"}],["path",{"d":"M15.8 15V13.6A1.7 1.7 0 0 1 19.2 13.6V15"}]]);

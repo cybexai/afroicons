@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("dock", [["rect",{"x":"2.5","y":"4","width":"19","height":"16","rx":"2.5"}],["path",{"d":"M2.5 15H21.5"}],["circle",{"cx":"8","cy":"17.5","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"17.5","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"16","cy":"17.5","r":"0.9","fill":"currentColor","stroke":"none"}]]);

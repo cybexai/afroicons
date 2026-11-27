@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("devices-other", [["rect",{"x":"2.5","y":"7","width":"4.5","height":"10","rx":"1.3"}],["rect",{"x":"10","y":"3.5","width":"5.5","height":"17","rx":"1.6"}],["circle",{"cx":"12.75","cy":"15.2","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12.75","cy":"7.6","r":"0.8","fill":"currentColor","stroke":"none"}],["rect",{"x":"18.5","y":"9.2","width":"3","height":"5.6","rx":"1.2"}],["path",{"d":"M19.4 9.2V7.2M20.6 9.2V7.2M19.4 14.8V16.8M20.6 14.8V16.8"}]]);

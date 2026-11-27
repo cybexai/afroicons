@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("logs", [["circle",{"cx":"4.5","cy":"6","r":"1.1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"4.5","cy":"12","r":"1.1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"4.5","cy":"18","r":"1.1","fill":"currentColor","stroke":"none"}],["path",{"d":"M8 6H10M8 12H10M8 18H10M13.5 6H20.5M13.5 12H20.5M13.5 18H18"}]]);

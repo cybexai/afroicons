@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("grip-vertical", [["circle",{"cx":"9","cy":"5.5","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"15","cy":"5.5","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"9","cy":"12","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"15","cy":"12","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"9","cy":"18.5","r":"1.5","fill":"currentColor","stroke":"none"}],["circle",{"cx":"15","cy":"18.5","r":"1.5","fill":"currentColor","stroke":"none"}]]);

@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("microwave", [["rect",{"x":"2.5","y":"5","width":"19","height":"13","rx":"2"}],["rect",{"x":"5.5","y":"8","width":"9","height":"7","rx":"1"}],["circle",{"cx":"18","cy":"9.5","r":"0.95","fill":"currentColor","stroke":"none"}],["circle",{"cx":"18","cy":"13.5","r":"0.95","fill":"currentColor","stroke":"none"}],["path",{"d":"M6 18V20M18 18V20"}]]);

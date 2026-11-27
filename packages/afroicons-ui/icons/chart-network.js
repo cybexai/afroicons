@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("chart-network", [["path",{"d":"M4 3.5V20H20.5"}],["path",{"d":"M8.5 15.5L12.5 8.5L18 12.5"}],["circle",{"cx":"8.5","cy":"15.5","r":"1.6","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12.5","cy":"8.5","r":"1.6","fill":"currentColor","stroke":"none"}],["circle",{"cx":"18","cy":"12.5","r":"1.6","fill":"currentColor","stroke":"none"}]]);

@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("bandage", [["rect",{"x":"2.5","y":"7.5","width":"19","height":"9","rx":"4.5"}],["path",{"d":"M8.5 7.5V16.5M15.5 7.5V16.5"}],["circle",{"cx":"10.7","cy":"10.4","r":"0.8","fill":"currentColor","stroke":"none"}],["circle",{"cx":"13.3","cy":"10.4","r":"0.8","fill":"currentColor","stroke":"none"}],["circle",{"cx":"10.7","cy":"13.6","r":"0.8","fill":"currentColor","stroke":"none"}],["circle",{"cx":"13.3","cy":"13.6","r":"0.8","fill":"currentColor","stroke":"none"}]]);

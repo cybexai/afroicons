@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("bell-electric", [["circle",{"cx":"12","cy":"9.5","r":"6.5"}],["circle",{"cx":"12","cy":"9.5","r":"1.5","fill":"currentColor","stroke":"none"}],["rect",{"x":"8","y":"18","width":"8","height":"3.5","rx":"1.2"}],["path",{"d":"M13.5 18L16.2 15.2"}],["circle",{"cx":"16.8","cy":"14.6","r":"1.3","fill":"currentColor","stroke":"none"}]]);

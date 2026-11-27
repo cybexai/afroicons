@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("contact-page", [["path",{"d":"M14 3H7C5.9 3 5 3.9 5 5V19C5 20.1 5.9 21 7 21H17C18.1 21 19 20.1 19 19V8Z"}],["path",{"d":"M14 3V8H19"}],["circle",{"cx":"12","cy":"11.6","r":"1.9","fill":"currentColor","stroke":"none"}],["path",{"d":"M8.3 18.3C8.6 16.4 10.1 15.2 12 15.2S15.4 16.4 15.7 18.3Z","fill":"currentColor","stroke":"none"}]]);

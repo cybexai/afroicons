@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("gateway", [["rect",{"x":"3","y":"3","width":"4.5","height":"4.5","rx":"1"}],["rect",{"x":"16.5","y":"3","width":"4.5","height":"4.5","rx":"1"}],["rect",{"x":"3","y":"16.5","width":"4.5","height":"4.5","rx":"1"}],["rect",{"x":"16.5","y":"16.5","width":"4.5","height":"4.5","rx":"1"}],["path",{"d":"M7.5 5.25H16.5M7.5 18.75H16.5M5.25 7.5V16.5M18.75 7.5V16.5"}]]);

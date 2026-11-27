@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("elderly-woman", [["circle",{"cx":"11","cy":"4.3","r":"1.8"}],["circle",{"cx":"13","cy":"2.9","r":"1.1","fill":"currentColor","stroke":"none"}],["path",{"d":"M10.6 9C10.45 9.6 10.3 9.9 10.2 11L7 17.5H13.5L11 11"}],["path",{"d":"M9 17.5V20.5M11.5 17.5V20.5"}],["path",{"d":"M10.6 9.5L13.8 12.4"}],["path",{"d":"M15 21V12.6A1.3 1.3 0 0 1 17.6 12.6"}]]);

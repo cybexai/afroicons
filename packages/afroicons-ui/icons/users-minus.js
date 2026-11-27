@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("users-minus", [["circle",{"cx":"9","cy":"9.5","r":"3.3"}],["path",{"d":"M5.8 8.6C5.6 5.6 7.4 4 9.4 4.1C11.4 4.2 12.6 5.8 12.3 8.4"}],["circle",{"cx":"12.6","cy":"4.6","r":"1.1","fill":"currentColor","stroke":"none"}],["path",{"d":"M3 20.5C3 17.2 5.7 15 9 15S15 17.2 15 20.5"}],["path",{"d":"M17.5 15C19.6 15.6 21 17.6 21 20.2"}],["path",{"d":"M15.5 9.5H21"}]]);

@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("pizza", [["path",{"d":"M4 7L12 21L20 7"}],["path",{"d":"M4 7C9 4 15 4 20 7"}],["path",{"d":"M5.6 9.8C9.8 7.7 14.2 7.7 18.4 9.8"}],["circle",{"cx":"10","cy":"12.8","r":"1.3","fill":"currentColor","stroke":"none"}],["circle",{"cx":"14.2","cy":"13.3","r":"1.3","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"16.8","r":"1.3","fill":"currentColor","stroke":"none"}]]);

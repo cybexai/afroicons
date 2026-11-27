@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("scan-face", [["path",{"d":"M3.5 8V6C3.5 4.6 4.6 3.5 6 3.5H8M16 3.5H18C19.4 3.5 20.5 4.6 20.5 6V8M20.5 16V18C20.5 19.4 19.4 20.5 18 20.5H16M8 20.5H6C4.6 20.5 3.5 19.4 3.5 18V16"}],["circle",{"cx":"9","cy":"9.8","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"15","cy":"9.8","r":"1","fill":"currentColor","stroke":"none"}],["path",{"d":"M8.5 14C9.4 15.3 10.6 16 12 16S14.6 15.3 15.5 14"}]]);

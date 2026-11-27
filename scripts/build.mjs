@@ -175,12 +175,17 @@ writeFileSync(join(U, "icons.json"), JSON.stringify(ui.map(({ id, fr, en, family
 // Pour le site : les dessins d'interface à part (≈ 120 Ko gzip), chargés juste après le premier affichage, comme les emojis.
 writeFileSync(join(G, "ui.json"), JSON.stringify(ui.map(({ id, fr, en, family, afro, extra }) => ({ id, fr, en, family, afro, ...(extra ? { extra } : {}) }))));
 writeFileSync(join(G, "ui-bodies.json"), JSON.stringify(Object.fromEntries(ui.map((i) => [i.id, i.body]))));
-let ujs = `// afroicons-ui v${version} — généré, ne pas modifier à la main.
+// Un fichier par icône (icons/plus.js…) et un index.js qui ne fait que réexporter : l'outil d'assemblage
+// de l'application (Rollup, webpack) range ainsi chaque icône dans le morceau de l'écran qui s'en sert,
+// au lieu de tout mettre dans le morceau principal. Le composant commun est dans make.js.
+const UI_ICONS = join(U, "icons");
+rmSync(UI_ICONS, { recursive: true, force: true });
+mkdirSync(UI_ICONS, { recursive: true });
+writeFileSync(join(U, "make.js"), `// afroicons-ui v${version} — généré, ne pas modifier à la main.
 import { createElement, forwardRef } from "react";
-export * from "lucide-react";
 
 const el = ([t, p, c], k) => createElement(t, { key: k, ...p }, ...(c ? c.map(el) : []));
-const make = (name, nodes) => {
+export const make = (name, nodes) => {
   const C = forwardRef(function Afroicon({ color = "currentColor", size = 24, strokeWidth = ${STROKE}, absoluteStrokeWidth, className = "", children, ...rest }, ref) {
     return createElement("svg", {
       ref, xmlns: "http://www.w3.org/2000/svg", width: size, height: size, viewBox: "0 0 24 24", fill: "none",
@@ -192,6 +197,9 @@ const make = (name, nodes) => {
   C.displayName = name;
   return C;
 };
+`);
+let ujs = `// afroicons-ui v${version} — généré, ne pas modifier à la main.
+export * from "lucide-react";
 `;
 let udts = `// afroicons-ui v${version} — généré, ne pas modifier à la main.
 export * from "lucide-react";
@@ -209,7 +217,8 @@ let nbAlias = 0;
 for (const i of ui) {
   const names = [i.id, ...(i.extra ? [] : lucideAliases(i.id))];
   nbAlias += names.length - 1;
-  ujs += `export const ${i.id} = /*#__PURE__*/ make("${kebab(i.id)}", ${JSON.stringify(toJsxChildren(i.body))});\nexport { ${names.flatMap((n) => [n === i.id ? null : `${i.id} as ${n}`, `${i.id} as ${n}Icon`, `${i.id} as Lucide${n}`]).filter(Boolean).join(", ")} };\n`;
+  writeFileSync(join(UI_ICONS, `${kebab(i.id)}.js`), `import { make } from "../make.js";\nexport default /*#__PURE__*/ make("${kebab(i.id)}", ${JSON.stringify(toJsxChildren(i.body))});\n`);
+  ujs += `export { ${names.flatMap((n) => [`default as ${n}`, `default as ${n}Icon`, `default as Lucide${n}`]).join(", ")} } from "./icons/${kebab(i.id)}.js";\n`;
   udts += `/** ${i.fr} · ${i.en}${i.afro ? ` — ${i.afro}` : ""} */\n` + names.map((n) => `export declare const ${n}: LucideIcon;\nexport declare const ${n}Icon: LucideIcon;\nexport declare const Lucide${n}: LucideIcon;\n`).join("");
 }
 ujs += `export const afroiconNames = ${JSON.stringify(ui.map((i) => i.id))};\n`;

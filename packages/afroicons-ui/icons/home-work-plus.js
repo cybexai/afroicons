@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("home-work-plus", [["path",{"d":"M3 12L8.5 7L14 12"}],["path",{"d":"M4.5 10.6V20.5H12.5"}],["path",{"d":"M12.5 10.6V13"}],["path",{"d":"M7.3 20.5V17.2H9.7V20.5"}],["path",{"d":"M10.7 9V3.5H20.5V12"}],["circle",{"cx":"14","cy":"6.6","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"17.3","cy":"6.6","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"17.3","cy":"9.6","r":"0.9","fill":"currentColor","stroke":"none"}],["path",{"d":"M18 15V21M15 18H21"}]]);

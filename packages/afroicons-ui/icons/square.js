@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("square", [["rect",{"x":"4","y":"4","width":"16","height":"16","rx":"2.5"}]]);

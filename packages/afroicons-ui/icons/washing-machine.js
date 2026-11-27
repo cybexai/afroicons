@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("washing-machine", [["rect",{"x":"4","y":"2.5","width":"16","height":"19","rx":"2.5"}],["path",{"d":"M4 7H20"}],["circle",{"cx":"7","cy":"4.8","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"9.8","cy":"4.8","r":"0.9","fill":"currentColor","stroke":"none"}],["circle",{"cx":"12","cy":"14.2","r":"4.5"}],["path",{"d":"M9.6 14.7C10.8 13.6 13.2 15.8 14.4 14.7"}]]);

@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("party-popper", [["path",{"d":"M3.5 20.5L8.2 8.7L15.3 15.8Z"}],["path",{"d":"M11 8.5C12.1 7 11.9 5 10.6 3.8"}],["path",{"d":"M15.5 13C17 12 19 12.2 20.2 13.5"}],["path",{"d":"M13.5 10.5L18 6"}],["circle",{"cx":"15.2","cy":"4.2","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"20","cy":"8.8","r":"1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"19.6","cy":"4","r":"0.9","fill":"currentColor","stroke":"none"}]]);

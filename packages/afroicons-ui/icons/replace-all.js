@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("replace-all", [["rect",{"x":"9","y":"3","width":"6","height":"6","rx":"1.8"}],["rect",{"x":"2.5","y":"13.5","width":"6","height":"7","rx":"1.8"}],["rect",{"x":"15.5","y":"13.5","width":"6","height":"7","rx":"1.8"}],["path",{"d":"M9 6H7.5C6.4 6 5.5 6.9 5.5 8V10"}],["path",{"d":"M3.3 7.8L5.5 10L7.7 7.8"}],["path",{"d":"M15 6H16.5C17.6 6 18.5 6.9 18.5 8V10"}],["path",{"d":"M16.3 7.8L18.5 10L20.7 7.8"}]]);

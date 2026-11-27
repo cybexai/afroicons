@@ -1,0 +1,2 @@
+import { make } from "../make.js";
+export default /*#__PURE__*/ make("list-square", [["rect",{"x":"3","y":"3","width":"18","height":"18","rx":"3"}],["circle",{"cx":"7.8","cy":"8","r":"1.1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"7.8","cy":"12","r":"1.1","fill":"currentColor","stroke":"none"}],["circle",{"cx":"7.8","cy":"16","r":"1.1","fill":"currentColor","stroke":"none"}],["path",{"d":"M11 8H16.5M11 12H16.5M11 16H16.5"}]]);
