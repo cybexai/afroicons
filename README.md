@@ -76,12 +76,12 @@ replace();
 | Musique & arts | 42 | djembé, kora, balafon, krar, oud, guembri, mbira, kakaki |
 | Symboles & textiles | 26 | sankofa, gye nyame, kente, bogolan, tête d'Ife, boucliers |
 | Cuisine | 159 | thiéboudienne, jollof, attiéké, injera, couscous, ugali, ndolè, eru, achu, mafé, bissap, ataya, corossol… |
-| Vie quotidienne | 67 | moto-taxi, chaise en plastique, bassine émaillée, fourneau à charbon |
+| Vie quotidienne | 70 | moto-taxi, chaise en plastique, bassine émaillée, fourneau à charbon |
 | Architecture | 23 | Djenné, case obus, Lalibela, Tiébélé, Ganvié, toguna |
 | Peuples et tenues | 27 | massaï, touareg, peule, habesha, ndebele, wolof, haoussa, griot |
 | Cartes des pays | 54 | le contour de chaque pays africain (`carte-cameroun`), relié à son drapeau ; d'après Natural Earth (domaine public) |
 | Drapeaux | 56 | les 54 États africains membres de l'ONU, aux couleurs officielles, et ceux de l'Union africaine et panafricain |
-| Emojis | 465 | 138 emojis Unicode redessinés (😀 👍 ❤️ 🐘 🥭…, visages et mains dans les 5 teintes de peau) et 345 emojis africains originaux : peuples et tenues, villages, 117 plats, 22 boissons, fruits et légumes, 107 animaux, instruments de musique, vie quotidienne, paysages et symboles. Chaque emoji africain a son icône au trait équivalente (champ `emoji` / `icon`) |
+| Emojis | 483 | 138 emojis Unicode redessinés (😀 👍 ❤️ 🐘 🥭…, visages et mains dans les 5 teintes de peau) et 345 emojis africains originaux : peuples et tenues, villages, 117 plats, 22 boissons, fruits et légumes, 107 animaux, instruments de musique, vie quotidienne, paysages et symboles. Chaque emoji africain a son icône au trait équivalente (champ `emoji` / `icon`) |
 
 Chaque icône porte un nom français et anglais, une catégorie, une région (`ouest`, `centre`, `est`, `nord`, `australe`, `pan`) et des mots-clés locaux (benskin, okada, matatu, attiéké…). Tout est dans `icons.json`.
 

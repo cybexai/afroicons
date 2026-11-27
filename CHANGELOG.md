@@ -1,8 +1,9 @@
 # Journal des versions
 
-## À venir
+## 0.12.0 — 27 novembre 2026 · cachet, conteneur et parpaing, afroicons-ui découpé par icône
 - **3 nouvelles icônes culturelles** (au trait et remplies), pour les entreprises, l'administration et le BTP : `cachet` (tampon officiel à poignée, avec son empreinte), `conteneur` (conteneur maritime en perspective, pour l'import-export et les boutiques-conteneurs) et `parpaing` (agglo à deux alvéoles, vu de dessus). 588 icônes culturelles
 - `afroicons-ui` : **un fichier par icône** (`icons/plus.js`, `icons/wallet.js`…), et un `index.js` qui ne fait que les réexporter. L'outil d'assemblage de l'application (Vite/Rollup, webpack) range désormais chaque icône dans le morceau de l'écran qui s'en sert, au lieu de mettre toutes les icônes utilisées dans le morceau chargé au démarrage. Les imports ne changent pas : `import { Wallet } from "afroicons-ui"`
+- Site : la page d'une icône (afroicons.org/icones/…) affiche directement sa fiche, avec un bouton « Personnaliser et télécharger » ; Google indexe ainsi chaque page comme une page distincte
 
 ## 0.11.0 — 5 novembre 2026 · histoire des 54 pays, carte de l'Afrique, animaux redessinés, un plat pour chaque pays, bac à sable repensé, illustrations
 - **Les 116 animaux redessinés**, au trait et remplis : chaque espèce a sa silhouette (fini le même quadrupède pour l'âne, la hyène ou l'impala), tête à gauche comme son emoji, pattes effilées, détails qui restent lisibles à 16 px (cornes spiralées du koudou, cou du gérénuk, larmes du guépard, capuchon du cobra…). Une grande partie des emojis d'animaux est reprise aussi

@@ -1,4 +1,4 @@
-// afroicons-ui v0.11.0 — généré, ne pas modifier à la main.
+// afroicons-ui v0.12.0 — généré, ne pas modifier à la main.
 import { createElement, forwardRef } from "react";
 
 const el = ([t, p, c], k) => createElement(t, { key: k, ...p }, ...(c ? c.map(el) : []));

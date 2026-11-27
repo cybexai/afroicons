@@ -1,4 +1,4 @@
-// afroicons-ui v0.11.0 — généré, ne pas modifier à la main.
+// afroicons-ui v0.12.0 — généré, ne pas modifier à la main.
 export * from "lucide-react";
 export { default as Plus, default as PlusIcon, default as LucidePlus } from "./icons/plus.js";
 export { default as X, default as XIcon, default as LucideX } from "./icons/x.js";

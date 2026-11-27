@@ -1,6 +1,6 @@
 {
   "name": "afroicons",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "588 icônes SVG libres, au trait et remplies (dont les cartes des 54 pays et 42 monnaies), les 56 drapeaux (54 pays, l'Union africaine et le panafricain) et 483 emojis, qui racontent l'Afrique — paysages, faune, musique, symboles, cuisine, vie quotidienne, architecture, peuples, monnaies.",
   "type": "module",
   "main": "./index.js",
